@@ -12,4 +12,4 @@ USER node
 
 EXPOSE 4321
 
-CMD ["npm", "run", "dev", "--", "--host"]
+CMD ["npm", "run", "dev", "--", "--host", "--force"]

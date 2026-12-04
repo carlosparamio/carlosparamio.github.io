@@ -1,6 +1,7 @@
 services:
   dev:
     build: .
+    command: npm run dev -- --host --force
     user: "1000:1000"
     ports:
       - "4321:4321"

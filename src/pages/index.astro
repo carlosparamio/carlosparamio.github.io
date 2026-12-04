@@ -36,6 +36,7 @@ const services = [
         </p>
         <div class="hero-actions animate-fade-up" style="animation-delay: 240ms;">
           <a href="/projects" class="btn btn-primary">See selected work</a>
+          <a href="/about" class="btn btn-secondary">About my background</a>
         </div>
       </div>
     </div>
@@ -43,9 +44,10 @@ const services = [
 
   <section class="section shell" aria-labelledby="services-heading">
     <header class="section-heading animate-fade-up">
+      <span class="section-kicker">Focus</span>
       <h2 id="services-heading">Cloud systems, technical leadership, and AI-assisted delivery</h2>
       <p class="section-description">
-        <strong>Cloud architecture at scale</strong> — Design AWS and SaaS platforms that absorb real traffic, AI workloads, and operational pressure without turning cost or reliability into surprises. Architecture remains the foundation: clear boundaries, resilient platforms, cost awareness, and technical leadership. AI is a new layer in that system, not a replacement for engineering judgment.
+        AWS and SaaS platforms built for real traffic, cost discipline, and operational clarity. AI is a new layer in that system, not a replacement for engineering judgment.
       </p>
     </header>
     {services.length > 0 && (
@@ -124,9 +126,10 @@ const services = [
 
   .hero-kicker {
     width: fit-content;
-    font-size: var(--text-sm);
-    letter-spacing: 0;
-    font-weight: 600;
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    letter-spacing: 0.04em;
+    font-weight: 500;
     color: var(--color-accent);
     border: 1px solid color-mix(in oklch, var(--color-accent) 28%, transparent);
     border-radius: 999px;

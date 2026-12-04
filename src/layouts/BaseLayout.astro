@@ -27,8 +27,8 @@ const { title, description = 'Web application development and architecture exper
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"></noscript>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"></noscript>
     <ClientRouter />
     <title>{title} | Carlos Paramio</title>
     <script type="application/ld+json" set:html={JSON.stringify({
@@ -62,7 +62,17 @@ const { title, description = 'Web application development and architecture exper
       document.addEventListener('astro:page-load', initTheme);
     </script>
     <style is:global>
+      @font-face {
+        font-family: 'Ndot-57';
+        src: url('/fonts/Ndot57-Regular.woff2') format('woff2');
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
       :root {
+        --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+        --font-ndot: 'Ndot-57', 'Plus Jakarta Sans', system-ui, sans-serif;
         /* Redesign branch: agentic infrastructure lab */
         --color-primary: oklch(35% 0.06 130);
         --color-secondary: oklch(28% 0.05 130);
@@ -354,18 +364,17 @@ const { title, description = 'Web application development and architecture exper
       .btn-primary {
         background-color: var(--color-primary);
         color: var(--color-text-inverse);
-        box-shadow: 0 1px 2px oklch(0% 0 0 / 0.1);
       }
 
       .btn-primary:hover {
-        box-shadow: 0 4px 12px oklch(0% 0 0 / 0.15);
+        background-color: var(--color-btn-hover-bg);
+        color: var(--color-btn-hover-text);
         transform: translateY(-1px);
         text-decoration: none;
       }
 
       .btn-primary:active {
         transform: scale(0.97);
-        box-shadow: 0 1px 2px oklch(0% 0 0 / 0.1);
       }
 
       .btn-secondary {
@@ -416,10 +425,11 @@ const { title, description = 'Web application development and architecture exper
       }
 
       .section-kicker {
+        font-family: var(--font-mono);
         font-size: var(--text-xs);
         letter-spacing: 0.16em;
         text-transform: uppercase;
-        font-weight: 600;
+        font-weight: 500;
         color: var(--color-accent);
       }
 

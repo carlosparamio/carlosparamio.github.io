@@ -147,32 +147,33 @@ const { title, description = 'Web application development and architecture exper
       }
 
       :root.dark {
-        --color-primary: oklch(86% 0.12 130);
-        --color-secondary: oklch(75% 0.10 130);
-        --color-accent: oklch(65% 0.14 50);
-        --color-signal: oklch(80% 0.12 170);
-        --color-warm-signal: oklch(75% 0.16 70);
+        /* Warm charcoal & clay earth-tone dark mode */
+        --color-primary: oklch(94% 0.012 90);
+        --color-secondary: oklch(78% 0.045 142);
+        --color-accent: oklch(72% 0.13 52);
+        --color-signal: oklch(74% 0.06 155);
+        --color-warm-signal: oklch(76% 0.12 68);
 
-        --color-surface: oklch(15% 0.025 130);
-        --color-surface-raised: oklch(19% 0.032 130);
-        --color-background: oklch(10% 0.025 130);
+        --color-surface: oklch(18% 0.009 95);
+        --color-surface-raised: oklch(22% 0.011 95);
+        --color-background: oklch(14% 0.008 95);
 
-        --color-text: oklch(89% 0.035 130);
-        --color-text-muted: oklch(72% 0.04 130);
-        --color-text-subtle: oklch(64% 0.055 130);
-        --color-text-inverse: oklch(10% 0.025 130);
+        --color-text: oklch(88% 0.012 90);
+        --color-text-muted: oklch(72% 0.014 95);
+        --color-text-subtle: oklch(58% 0.014 98);
+        --color-text-inverse: oklch(14% 0.008 95);
 
-        --color-gray-50: oklch(15% 0.025 130);
-        --color-gray-100: oklch(20% 0.028 130);
-        --color-gray-200: oklch(30% 0.032 130);
+        --color-gray-50: oklch(18% 0.009 95);
+        --color-gray-100: oklch(23% 0.011 95);
+        --color-gray-200: oklch(31% 0.013 95);
 
-        --color-border: oklch(34% 0.055 130);
-        --color-border-subtle: oklch(24% 0.035 130);
+        --color-border: oklch(30% 0.014 98);
+        --color-border-subtle: oklch(24% 0.01 95);
 
-        --color-accent-bg: oklch(22% 0.07 55);
+        --color-accent-bg: oklch(24% 0.045 52);
 
-        --color-btn-hover-bg: oklch(86% 0.16 130);
-        --color-btn-hover-text: oklch(10% 0.025 130);
+        --color-btn-hover-bg: oklch(87% 0.022 82);
+        --color-btn-hover-text: oklch(14% 0.008 95);
       }
 
       * {
@@ -203,6 +204,13 @@ const { title, description = 'Web application development and architecture exper
         flex-direction: column;
         line-height: 1.625;
         transition: background-color 400ms var(--ease-out-quart), color 400ms var(--ease-out-quart);
+      }
+
+      :root.dark body {
+        background:
+          radial-gradient(circle at 18% 6%, color-mix(in oklch, var(--color-accent) 6%, transparent) 0 18rem, transparent 36rem),
+          radial-gradient(circle at 86% 10%, color-mix(in oklch, var(--color-signal) 4%, transparent) 0 16rem, transparent 34rem),
+          var(--color-background);
       }
 
       main {

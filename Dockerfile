@@ -12,4 +12,4 @@ USER node
 
 EXPOSE 4321
 
-CMD ["npm", "run", "dev", "--", "--host", "--force"]
+CMD ["sh", "-c", "rm -f .astro/dev.json && exec npm run dev -- --host"]

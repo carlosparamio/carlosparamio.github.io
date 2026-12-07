@@ -1,19 +1,40 @@
 {
   "books": [
     {
+      "title": "Vitrales",
+      "description": "Reconstruct 60 hidden stained-glass windows by firing light rays from the border slits. Deduce the position of colored crystals, opaline glass, silver mirrors, and obsidian tiles from exit points and 16 color blends across three difficulty levels.",
+      "url": "https://www.amazon.es/dp/B0HT2VCPTX",
+      "published": "2026",
+      "type": "Puzzle Book · English"
+    },
+    {
+      "title": "Vitrales",
+      "description": "Reconstruye 60 vidrieras ocultas disparando rayos de luz desde las rendijas del borde. Deduce la posición de cristales de color, láminas opalinas, espejos de plata y losas de obsidiana a partir de la salida y sus 16 mezclas de color en tres niveles de dificultad.",
+      "url": "https://www.amazon.es/dp/B0HSHRFP93",
+      "published": "2026",
+      "type": "Pasatiempos · Español"
+    },
+    {
+      "title": "Mythologic: 100 Logic & Cosmic Horror Puzzles",
+      "description": "Solve 100 spatial deduction cases set in the Cthulhu Mythos. Place investigators, creatures, and relics using clues plus line-of-sight and threat rules. Three difficulty levels, detailed solutions, and a single logical answer per puzzle.",
+      "url": "https://www.amazon.es/dp/B0HSHBGDC4",
+      "published": "2026",
+      "type": "Puzzle Book · English"
+    },
+    {
       "title": "Mythologic: 100 acertijos de lógica y horror cósmico",
       "description": "Resuelve 100 casos de deducción espacial ambientados en los Mitos de Cthulhu. Coloca investigadores, criaturas y reliquias usando pistas y reglas de visión y amenaza. Tres niveles de dificultad, soluciones detalladas y una única respuesta lógica por puzzle.",
       "url": "https://www.amazon.es/dp/B0HLT2X3HZ",
       "published": "2026",
       "isbn": "979-8170163212",
-      "type": "Pasatiempos"
+      "type": "Pasatiempos · Español"
     },
     {
       "title": "The Value of Memories",
       "year": 2011,
       "description": "Mankind has an expiration date. Sooner or later, the Universe will erase every trace of our existence. Jesus Blanco desperately seeks a way out of an ending that seems inevitable.",
       "url": "https://www.amazon.es/value-memories-Carlos-Paramio-Danta/dp/1794342427",
-      "type": "Novel"
+      "type": "Novel · English"
     },
     {
       "title": "El valor de los recuerdos",
@@ -21,7 +42,7 @@
       "description": "La humanidad tiene fecha de caducidad. Jesús Blanco busca desesperadamente una salida a un desenlace que parece inevitable.",
       "url": "https://www.amazon.es/valor-recuerdos-Carlos-Paramio-Danta-ebook/dp/B004KZOPV6",
       "isbn": "978-84-614-6869-0",
-      "type": "Novela"
+      "type": "Novela · Español"
     }
   ],
   "articles": [

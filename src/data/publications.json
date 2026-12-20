@@ -5,21 +5,33 @@
       "description": "Reconstruct 60 hidden stained-glass windows by firing light rays from the border slits. Deduce the position of colored crystals, opaline glass, silver mirrors, and obsidian tiles from exit points and 16 color blends across three difficulty levels.",
       "url": "https://www.amazon.es/dp/B0HT2VCPTX",
       "published": "2026",
-      "type": "Puzzle Book · English"
+      "type": "Puzzle Book · English",
+      "sample": {
+        "url": "/downloads/vitrales-sample-en.pdf",
+        "label": "Free sample (PDF · 1.3 MB)"
+      }
     },
     {
       "title": "Vitrales",
       "description": "Reconstruye 60 vidrieras ocultas disparando rayos de luz desde las rendijas del borde. Deduce la posición de cristales de color, láminas opalinas, espejos de plata y losas de obsidiana a partir de la salida y sus 16 mezclas de color en tres niveles de dificultad.",
       "url": "https://www.amazon.es/dp/B0HSHRFP93",
       "published": "2026",
-      "type": "Pasatiempos · Español"
+      "type": "Pasatiempos · Español",
+      "sample": {
+        "url": "/downloads/vitrales-sample-es.pdf",
+        "label": "Muestra gratuita (PDF · 1.3 MB)"
+      }
     },
     {
       "title": "Mythologic: 100 Logic & Cosmic Horror Puzzles",
       "description": "Solve 100 spatial deduction cases set in the Cthulhu Mythos. Place investigators, creatures, and relics using clues plus line-of-sight and threat rules. Three difficulty levels, detailed solutions, and a single logical answer per puzzle.",
       "url": "https://www.amazon.es/dp/B0HSHBGDC4",
       "published": "2026",
-      "type": "Puzzle Book · English"
+      "type": "Puzzle Book · English",
+      "sample": {
+        "url": "/downloads/mythologic-sample-en.pdf",
+        "label": "Free sample (PDF · 8.6 MB)"
+      }
     },
     {
       "title": "Mythologic: 100 acertijos de lógica y horror cósmico",
@@ -27,7 +39,11 @@
       "url": "https://www.amazon.es/dp/B0HLT2X3HZ",
       "published": "2026",
       "isbn": "979-8170163212",
-      "type": "Pasatiempos · Español"
+      "type": "Pasatiempos · Español",
+      "sample": {
+        "url": "/downloads/mythologic-sample-es.pdf",
+        "label": "Muestra gratuita (PDF · 8.6 MB)"
+      }
     },
     {
       "title": "The Value of Memories",
